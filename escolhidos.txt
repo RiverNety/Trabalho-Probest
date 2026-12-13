@@ -1,0 +1,2 @@
+cliente8 taxas de transferência relativamente baixas e perda de pacotes elevada
+server5 RTT alto e pelas taxas menores
