@@ -1,0 +1,4 @@
+Ao calcular o coeficiente de pearson percebemos que os graficos nao são o que esperávamos, na verdade eles formam grupos
+um tanto seletos em que algumas medições se agrupam, imaginamos que isso seja resultado de variaveis que nao conhecemos
+a respeito de como a transferencia de dados ocorre em uma rede que leva a esse comportamento em grupos, mas ao calcular os
+coeficientes de pearson notamos as relações positivas ou negativas que esperávamos entre as variaves que escolhemos plotar

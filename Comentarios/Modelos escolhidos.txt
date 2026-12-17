@@ -1,0 +1,3 @@
+Modelo Normal–Normal para RTT
+Modelo Beta–Binomial para a fração de perda
+Modelo Gama–Gama para a Throughput

@@ -1,0 +1,16 @@
+Coeficientes de correlação de Pearson
+
+Cliente 08
+  rtt_download_sec x download_throughput_bps: -0.317103 (n=625)
+  rtt_upload_sec x upload_throughput_bps: -0.274877 (n=625)
+  packet_loss_percent x download_throughput_bps: -0.384383 (n=625)
+  packet_loss_percent x upload_throughput_bps: -0.415030 (n=625)
+  download_throughput_bps x upload_throughput_bps: 0.913957 (n=625)
+
+Servidor 05
+  rtt_download_sec x download_throughput_bps: -0.770126 (n=545)
+  rtt_upload_sec x upload_throughput_bps: -0.773176 (n=545)
+  packet_loss_percent x download_throughput_bps: -0.008154 (n=545)
+  packet_loss_percent x upload_throughput_bps: -0.116396 (n=545)
+  download_throughput_bps x upload_throughput_bps: 0.851242 (n=545)
+
