@@ -1,0 +1,11 @@
+﻿Grupo,Variável,Modelo,n,Estimativas MLE
+client08,rtt_download_sec,Normal,625,μ = 0.0544194 s; σ² = 0.00453127 s²
+client08,rtt_upload_sec,Normal,625,μ = 0.0407769 s; σ² = 0.0038548 s²
+client08,download_throughput_bps,Gama,625,k = 1.13847; β = 0.00486756 por Mbps
+client08,upload_throughput_bps,Gama,625,k = 1.29935; β = 0.00575194 por Mbps
+client08,packet_loss_percent,Binomial,625,p = 0.0505744 (5.057%)
+server05,rtt_download_sec,Normal,545,μ = 0.123079 s; σ² = 0.00456565 s²
+server05,rtt_upload_sec,Normal,545,μ = 0.124031 s; σ² = 0.00472958 s²
+server05,download_throughput_bps,Gama,545,k = 1.7905; β = 0.00889896 por Mbps
+server05,upload_throughput_bps,Gama,545,k = 2.2372; β = 0.0141354 por Mbps
+server05,packet_loss_percent,Binomial,545,p = 0.0274661 (2.747%)

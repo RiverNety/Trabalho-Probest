@@ -1,0 +1,11 @@
+grupo,variavel,modelo,n_valido,n_excluido,mu_s,variancia_s2,forma_k,taxa_por_Mbps,taxa_por_bps,p,pacotes_por_observacao,perdas_estimadas
+client08,rtt_download_sec,normal,625,0,0.05441943839999999,0.004531274149628605,,,,,,
+client08,rtt_upload_sec,normal,625,0,0.04077692479999999,0.0038548001501399454,,,,,,
+client08,download_throughput_bps,gama,625,0,,,1.138471324486264,0.0048675581483719945,4.867558148371994e-09,,,
+client08,upload_throughput_bps,gama,625,0,,,1.299354527436136,0.005751938548758473,5.751938548758473e-09,,,
+client08,packet_loss_percent,binomial,625,0,,,,,,0.0505744,1000.0,31609.0
+server05,rtt_download_sec,normal,545,0,0.12307900366972477,0.004565653013306409,,,,,,
+server05,rtt_upload_sec,normal,545,0,0.12403108073394493,0.004729582429942105,,,,,,
+server05,download_throughput_bps,gama,545,0,,,1.7905041595298112,0.008898961528159458,8.898961528159458e-09,,,
+server05,upload_throughput_bps,gama,545,0,,,2.237197311740949,0.014135368078837737,1.4135368078837738e-08,,,
+server05,packet_loss_percent,binomial,545,0,,,,,,0.02746605504587156,1000.0,14969.0
