@@ -473,6 +473,14 @@ O cliente 05 muda no mesmo momento (de cerca de 105 Mbps e 10\% de perda para ce
   \item \textbf{Perda}: as duas preditivas Beta--Binomiais são estreitas (variância de 0,65 e 0,34 p.p.$^2$, contra 3,2 e 4,9 p.p.$^2$ no teste) e centradas onde quase não há dados. No servidor 05, a perda prevista (3,48\%) supera a observada (1,04\%) em parte porque os clientes 05 e 08, que geravam a cauda de perdas desse servidor, melhoraram justamente no período de teste.
 \end{itemize}
 
+\needspace{7\baselineskip}\paragraph{Sensibilidade ao parâmetro fixo.} O enunciado sugere fixar $\sigma^2$ e $k$ nos valores da Seção~4, estimados com a amostra completa. Refizemos a previsão com esses valores, mantendo as posteriores calculadas só com o treino:
+\begin{itemize}
+  \item as médias preditivas quase não mudam (89,9 Mbps para o throughput do cliente 08; 127,4 ms para o RTT de download do servidor 05);
+  \item no cliente 08, a variância preditiva do throughput sobe de 155 para 7.130 Mbps$^2$, ainda muito abaixo dos 122.780 Mbps$^2$ do teste;
+  \item no servidor 05, a variância do throughput passa a 23.197 Mbps$^2$ (teste: 21.525) e a do RTT de download a 4.578 ms$^2$ (teste: 4.104).
+\end{itemize}
+As conclusões são as mesmas. Mantivemos como resultado principal os valores estimados só no treino, porque os da amostra completa já incluem os dados de teste.
+
 \needspace{7\baselineskip}\paragraph{Conclusão da parte bayesiana.} Os modelos conjugados dão fórmulas fechadas e posteriores fáceis de interpretar. A qualidade das previsões, porém, depende de três hipóteses que os dados violam: estacionariedade (o cliente 08 muda de regime), unimodalidade (RTT e throughput formam grupos) e homogeneidade da probabilidade de perda (há superdispersão forte). A incerteza da posterior é pequena porque $n$ é grande, mas isso dá falsa confiança quando o modelo está errado.
 
 % ------------------------------------------------------------------ 6
