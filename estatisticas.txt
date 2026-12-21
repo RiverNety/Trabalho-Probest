@@ -1,5 +1,6 @@
 Estatísticas por cliente e servidor
 Variância e desvio padrão amostrais (n - 1).
+Valores negativos (códigos de falha) são tratados como ausentes.
 
 CLIENTES — client01 (linhas: 476)
                                 Média       Mediana     Variância  Desvio padrão  N válidos
@@ -19,19 +20,19 @@ packet_loss_percent        0.78142796   0.065453477     3.5334862      1.8797569
 
 CLIENTES — client03 (linhas: 534)
                                 Média       Mediana     Variância  Desvio padrão  N válidos
-download_throughput_bps 6.1327841e+08 8.1244541e+08 1.0929232e+17  3.3059389e+08        534
-rtt_download_sec          0.044448182          0.01  0.0031611429    0.056224042        534
+download_throughput_bps 6.1442903e+08 8.1246959e+08 1.0878946e+17  3.2983247e+08        533
+rtt_download_sec           0.04453345          0.01  0.0031631951    0.056242289        533
 upload_throughput_bps    5.212098e+08 5.9277324e+08  4.406752e+16  2.0992265e+08        534
 rtt_upload_sec            0.032985869      0.004359  0.0025535854    0.050533013        534
-packet_loss_percent        0.67495193   0.074916722     2.0673364      1.4378235        534
+packet_loss_percent        0.67809443   0.074979097     2.0659391      1.4373375        533
 
 CLIENTES — client04 (linhas: 461)
                                 Média       Mediana     Variância  Desvio padrão  N válidos
-download_throughput_bps 5.8057888e+08 7.9915014e+08 1.1999811e+17  3.4640743e+08        461
-rtt_download_sec          0.050853508         0.012    0.00305151    0.055240475        461
-upload_throughput_bps   5.4898623e+08 6.2232417e+08  6.146564e+16  2.4792265e+08        461
-rtt_upload_sec            0.035188351      0.008341   0.004894735    0.069962383        461
-packet_loss_percent        0.51280804   0.049318417     1.7301046      1.3153344        461
+download_throughput_bps  5.843818e+08 8.0089521e+08 1.1855863e+17  3.4432343e+08        458
+rtt_download_sec          0.051193159         0.012  0.0030537755    0.055260977        458
+upload_throughput_bps   5.5017967e+08 6.2254161e+08  6.094151e+16  2.4686334e+08        460
+rtt_upload_sec            0.037438761     0.0083475  0.0025656505    0.050652251        460
+packet_loss_percent        0.52271727   0.050703672       1.72634      1.3139026        458
 
 CLIENTES — client05 (linhas: 482)
                                 Média       Mediana     Variância  Desvio padrão  N válidos
@@ -45,17 +46,17 @@ CLIENTES — client06 (linhas: 534)
                                 Média       Mediana     Variância  Desvio padrão  N válidos
 download_throughput_bps 6.1125843e+08 8.3023594e+08 1.1604897e+17   3.406596e+08        534
 rtt_download_sec          0.046760792     0.0099445  0.0031964161    0.056536856        534
-upload_throughput_bps   6.0653474e+08 7.3869873e+08 6.5939263e+16  2.5678641e+08        534
-rtt_upload_sec            0.031781674      0.003858  0.0046646508    0.068298249        534
+upload_throughput_bps    6.076727e+08 7.3887263e+08 6.5370399e+16  2.5567636e+08        533
+rtt_upload_sec            0.033717475      0.003862  0.0026685867    0.051658365        533
 packet_loss_percent        0.83215002    0.71706616     1.0349041      1.0173023        534
 
 CLIENTES — client07 (linhas: 540)
                                 Média       Mediana     Variância  Desvio padrão  N válidos
-download_throughput_bps 6.2974196e+08 8.3441902e+08 1.1043679e+17  3.3232031e+08        540
-rtt_download_sec           0.04628743         0.013  0.0033200703    0.057620051        540
+download_throughput_bps 6.3091031e+08 8.3443129e+08 1.0990357e+17  3.3151707e+08        539
+rtt_download_sec          0.046375161         0.013  0.0033220774    0.057637465        539
 upload_throughput_bps   4.9123676e+08 5.5082943e+08 3.7130477e+16   1.926927e+08        540
 rtt_upload_sec            0.034639989      0.008962  0.0026655698    0.051629156        540
-packet_loss_percent        0.52965863   0.087594912     2.4299403      1.5588266        540
+packet_loss_percent        0.53249658   0.088475175     2.4300997      1.5588777        539
 
 CLIENTES — client08 (linhas: 625)
                                 Média  Mediana     Variância  Desvio padrão  N válidos
@@ -115,11 +116,11 @@ packet_loss_percent         2.2571833     1.0169397     7.8540412      2.8025062
 
 SERVIDORES — server02 (linhas: 576)
                                 Média       Mediana     Variância  Desvio padrão  N válidos
-download_throughput_bps 6.3485999e+08 7.6177871e+08 7.8134933e+16  2.7952627e+08        576
-rtt_download_sec          0.011379415         0.011 6.9709195e-06   0.0026402499        576
-upload_throughput_bps    4.405861e+08 4.3140556e+08 1.1028555e+17  3.3209268e+08        576
-rtt_upload_sec            0.011301753     0.0112455  0.0018001875    0.042428617        576
-packet_loss_percent         1.9778614    0.79349326      8.136013      2.8523697        576
+download_throughput_bps 6.3707204e+08 7.6249141e+08 7.6995957e+16  2.7748145e+08        574
+rtt_download_sec          0.011422549         0.011 6.4584833e-06   0.0025413546        574
+upload_throughput_bps   4.4135234e+08 4.3208856e+08 1.1013891e+17  3.3187183e+08        575
+rtt_upload_sec            0.013060539      0.011247 1.8463311e-05   0.0042968955        575
+packet_loss_percent         1.9882372     0.8020539     8.1333514      2.8519031        574
 
 SERVIDORES — server03 (linhas: 544)
                                 Média       Mediana     Variância  Desvio padrão  N válidos
@@ -131,11 +132,11 @@ packet_loss_percent         2.1300307    0.83501329     8.5574658      2.9253146
 
 SERVIDORES — server04 (linhas: 579)
                                 Média       Mediana     Variância  Desvio padrão  N válidos
-download_throughput_bps 1.9658309e+08 1.6840504e+08 3.1454873e+16  1.7735522e+08        579
-rtt_download_sec           0.12758723      0.118385  0.0044598088      0.0667818        579
+download_throughput_bps  1.969232e+08 1.6850826e+08 3.1442296e+16  1.7731976e+08        578
+rtt_download_sec            0.1278097      0.118387  0.0044388323    0.066624562        578
 upload_throughput_bps   1.5725071e+08 1.8191555e+08 8.2057355e+15       90585515        579
 rtt_upload_sec             0.12912228      0.118861  0.0045961627    0.067795005        579
-packet_loss_percent         1.9390489             0     15.780795      3.9725048        579
+packet_loss_percent         1.9441338             0     15.793148      3.9740594        578
 
 SERVIDORES — server05 (linhas: 545)
                                 Média       Mediana     Variância  Desvio padrão  N válidos
@@ -149,15 +150,15 @@ SERVIDORES — server06 (linhas: 561)
                                 Média       Mediana     Variância  Desvio padrão  N válidos
 download_throughput_bps 2.0537329e+08 1.6956378e+08  3.636863e+16  1.9070561e+08        561
 rtt_download_sec           0.12942948      0.118838  0.0050383342    0.070981224        561
-upload_throughput_bps   1.5743342e+08 1.8130891e+08 9.8215204e+15       99103584        561
-rtt_upload_sec             0.12883483         0.119  0.0075098589    0.086659442        561
+upload_throughput_bps   1.5771455e+08 1.8139349e+08 9.7946724e+15       98968037        560
+rtt_upload_sec              0.1308506     0.1190075  0.0052396734    0.072385588        560
 packet_loss_percent         1.9486104             0     17.959345      4.2378468        561
 
 SERVIDORES — server07 (linhas: 3746)
                                 Média       Mediana     Variância  Desvio padrão  N válidos
-download_throughput_bps  5.852195e+08  7.092044e+08 1.0798346e+17  3.2860836e+08       3746
-rtt_download_sec           0.02961403         0.009   0.002880341    0.053668809       3746
+download_throughput_bps 5.8553211e+08 7.0930783e+08 1.0785806e+17  3.2841751e+08       3744
+rtt_download_sec          0.029630383         0.009   0.002881379    0.053678478       3744
 upload_throughput_bps   4.4914483e+08 5.1325178e+08 9.2975206e+16  3.0491836e+08       3746
 rtt_upload_sec           0.0076440651      0.005448  2.620936e-05   0.0051195078       3746
-packet_loss_percent         1.6653239   0.089245775     9.6974894      3.1140792       3746
+packet_loss_percent         1.6667477     0.0892981     9.6988731      3.1143014       3744
 

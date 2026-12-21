@@ -83,6 +83,8 @@ def desenhar(dados, dist, modelo, titulo, unidade, destino):
                alpha=0.55, label="Frequência observada")
         ax.plot(eixo * 100 / PACOTES, dist.pmf(eixo), color="tab:orange", label="Massa binomial ajustada")
         ax.set_ylabel("Frequência relativa / probabilidade")
+        # Limita o eixo à faixa observada; a escala 0-100% escondia as barras.
+        ax.set_xlim(-0.5, 1.05 * max(np.max(dados), dist.ppf(0.9999) * 100 / PACOTES))
         teoricos = dist.ppf((np.arange(len(dados)) + 0.5) / len(dados)) * 100 / PACOTES
     else:
         ax.hist(dados, bins="auto", density=True, alpha=0.6, label="Dados")

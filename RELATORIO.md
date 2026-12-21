@@ -1,8 +1,10 @@
 # Análise estatística de medições de rede
 
+> Versão resumida. O relatório completo, com as figuras comentadas, está em [relatorio.pdf](relatorio.pdf).
+
 ## 1. Introdução e dados
 
-O objetivo é descrever medições de desempenho de rede, ajustar distribuições por máxima verossimilhança, realizar inferência bayesiana e comparar dois clientes por testes de razão de verossimilhança. O conjunto contém 7.087 registros, 13 clientes e 7 servidores, de 1 a 30 de agosto de 2025 (horários UTC). As variáveis são throughput e RTT de download e upload, além do percentual de perda de pacotes. Não há valores ausentes nas oito colunas do conjunto analisado. O throughput é originalmente expresso em bits/s, o RTT em segundos e a perda em percentual.
+O objetivo é descrever medições de desempenho de rede, ajustar distribuições por máxima verossimilhança, realizar inferência bayesiana e comparar dois clientes por testes de razão de verossimilhança. O conjunto contém 7.087 registros, 13 clientes e 7 servidores, de 1 a 30 de agosto de 2025 (horários UTC). As variáveis são throughput e RTT de download e upload, além do percentual de perda de pacotes. Não há células vazias, mas 7 registros têm códigos de falha (−1, ou −0,001 no RTT de download), tratados como ausentes nas estatísticas descritivas; nenhum deles pertence aos grupos modelados. O throughput é originalmente expresso em bits/s, o RTT em segundos e a perda em percentual.
 
 Os scripts [estatisticas.py](estatisticas.py) e [quantis.py](quantis.py) calculam as tabelas completas para cada cliente e servidor: [estatísticas](estatisticas.txt) e [quantis](quantis.txt). A variância nessas tabelas usa divisor n−1; as variâncias MLE abaixo usam divisor n. Os quantis 90%, 95% e 99% permitem observar episódios de RTT elevado e seus extremos; os quantis 5% e 10% de throughput ajudam a caracterizar desempenho baixo. A mediana complementa a média em distribuições assimétricas ou com grupos distintos.
 
